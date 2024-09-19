@@ -30,4 +30,7 @@ This tool follows [Semantic Versioning](https://semver.org/).  In brief:
   * Source distribution
   * Binary distributions for all Python versions and architectures
 8. Perform steps 1-6 again to bump to the next development version (e.g. `3.2.2-dev`) 
-  * **Important: do not tag the next development version (commit on the `main` branch)**
+
+
+> [!CAUTION]
+> Do not tag the next development version (commit on the `main` branch)**
