@@ -13,7 +13,7 @@ This tool follows [Semantic Versioning](https://semver.org/).  In brief:
 
 2. remove the `-dev` suffix in the version in the `pyproject.toml` file, for example to bump from `0.0.4-dev` to `0.0.4`: 
     ```console
-    $ poetry version 3.2.1
+    poetry version 3.2.1
     ```
 3. create a new branch for the release
     ```console
