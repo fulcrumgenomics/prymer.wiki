@@ -26,8 +26,8 @@ This tool follows [Semantic Versioning](https://semver.org/).  In brief:
 5. Open a [pull-request](https://github.com/fulcrumgenomics/prymer/pulls) for your branch on GitHub
 6. Upon approvals from the codeowner(s), squash and merge the pull request
 7. Tag the new commit on the `main` branch with the same SemVer, triggering a publish to PyPi and GitHub:
-  * Source distribution
-  * Binary distributions for all Python versions and architectures
+  - Source distribution
+  - Binary distributions for all Python versions and architectures
 8. Perform steps 1-6 again to bump to the next development version (e.g. `3.2.2-dev`) 
 
 
