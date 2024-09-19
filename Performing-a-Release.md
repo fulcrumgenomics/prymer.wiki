@@ -10,6 +10,9 @@ This tool follows [Semantic Versioning](https://semver.org/).  In brief:
 ### Publishing to PyPi
 
 1. **make sure you're on the `main` branch**
+    ```console
+    git switch main
+    ```
 2. create a new branch for the release
     ```console
     git checkout -b chore/release-3.2.1
